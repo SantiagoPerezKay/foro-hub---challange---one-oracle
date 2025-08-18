@@ -1,4 +1,4 @@
-package model;
+package com.one_oracle.foro.model;
 
 
 import jakarta.persistence.*;
